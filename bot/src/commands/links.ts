@@ -69,6 +69,22 @@ class CreateLink extends Command {
           value: "bua.pe",
         },
         {
+          name: "buape.org",
+          value: "buape.org",
+        },
+        {
+          name: "buape.app",
+          value: "buape.app",
+        },
+        {
+          name: "buape.dev",
+          value: "buape.dev",
+        },
+        {
+          name: "buape.net",
+          value: "buape.net",
+        },
+        {
           name: "go.buape.com",
           value: "go.buape.com",
         },
@@ -153,6 +169,22 @@ class DeleteLink extends Command {
           value: "bua.pe",
         },
         {
+          name: "buape.org",
+          value: "buape.org",
+        },
+        {
+          name: "buape.app",
+          value: "buape.app",
+        },
+        {
+          name: "buape.dev",
+          value: "buape.dev",
+        },
+        {
+          name: "buape.net",
+          value: "buape.net",
+        },
+        {
           name: "go.buape.com",
           value: "go.buape.com",
         },
@@ -229,6 +261,22 @@ class StatsLink extends Command {
         {
           name: "bua.pe",
           value: "bua.pe",
+        },
+        {
+          name: "buape.org",
+          value: "buape.org",
+        },
+        {
+          name: "buape.app",
+          value: "buape.app",
+        },
+        {
+          name: "buape.dev",
+          value: "buape.dev",
+        },
+        {
+          name: "buape.net",
+          value: "buape.net",
         },
         {
           name: "go.buape.com",

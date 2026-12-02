@@ -50,7 +50,7 @@ pub async fn main(req: Request, env: Env, _ctx: worker::Context) -> Result<Respo
 
 fn handle_root(host: &str) -> Result<Response> {
     let root_domain = match host {
-        "bua.pe" => "buape.com",
+        "bua.pe" | "buape.org" | "buape.app" | "buape.dev" | "buape.net" => "buape.com",
         host if host.ends_with(".bua.pe") => "bua.pe",
         host => {
             let re = Regex::new(r"^[^.]+\.(.+)$").map_err(|e| worker::Error::from(e.to_string()))?;
